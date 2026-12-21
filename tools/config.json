@@ -1,0 +1,33 @@
+{
+ "n": 3702,
+ "name": "Calendars & Months Clock & Angle Calculator",
+ "function": "works clock math for calendar months: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#38bdf8",
+ "layout": "bench",
+ "port": 37020,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"24\" width=\"84\" height=\"78\" rx=\"8\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M18 48 H102 M40 14 V34 M80 14 V34\" stroke=\"#38bdf8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"70\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"66\" cy=\"70\" r=\"7\" fill=\"#38bdf8\" opacity=\".6\"/><circle cx=\"54\" cy=\"88\" r=\"7\" fill=\"#38bdf8\" opacity=\".8\"/></svg>"
+}
